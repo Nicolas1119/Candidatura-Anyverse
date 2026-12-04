@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!-- Archivo generado por tools/empaquetar.mjs a partir de index.html. No editar a mano. -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nicolás · Candidatura Anyverse</title>
+<meta name="description" content="Candidatura de un alumno de 3.º de ESO del Liceo Francés de Madrid para una estancia educativa de observación de tres días en Anyverse en marzo de 2027.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#111111">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500&family=Roboto+Mono:wght@400;500&display=swap">
+<style>/* ../shared/css/base.css */
+/* ============================================================
+   TECH STAGE 2027 · ESTILOS BASE COMPARTIDOS
+   Solo estructura, accesibilidad y utilidades neutras.
+   Sin colores ni tipografías de marca: eso lo pone cada web
+   a través de sus variables (--bg, --ink, --accent, --line…).
+   ============================================================ */
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { margin: 0; overflow-x: clip; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+img, svg, video { display: block; max-width: 100%; height: auto; }
+h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
+ul[role="list"], ol[role="list"] { list-style: none; padding: 0; }
+a { color: inherit; }
+button { font: inherit; }
+table { border-collapse: collapse; width: 100%; }
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+
+/* Accesibilidad */
+.ts-skip { position: absolute; left: 12px; top: -60px; z-index: 100; padding: 10px 16px; background: var(--ink, #000); color: var(--bg, #fff); border-radius: 4px; text-decoration: none; }
+.ts-skip:focus { top: 12px; }
+.ts-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+:focus-visible { outline: 2px solid var(--focus, currentColor); outline-offset: 3px; }
+
+/* Bandas y contenedor */
+.band { padding-block: clamp(40px, 6vw, 96px); padding-inline: max(5vw, 16px, env(safe-area-inset-left, 0px)); }
+.wrap { max-width: 1240px; margin-inline: auto; }
+.scroll { overflow-x: auto; }
+
+/* Huecos pendientes: visibles, nunca disimulados */
+.ts-pending { display: inline-block; padding: 2px 8px; border: 1px dashed currentColor; border-radius: 3px; font-size: .875em; opacity: .8; white-space: normal; }
+
+/* Revelado (lo activa core.js solo si procede) */
+.will-reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
+.will-reveal.is-in { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+}
+
+/* Tablas que se apilan en móvil (cada página añade data-l con JS) */
+@media (max-width: 600px) {
+  .stack thead { display: none; }
+  .stack tr { display: grid; padding-block: 12px; }
+  .stack td { display: grid; grid-template-columns: 7.5em minmax(0, 1fr); gap: 8px; border: 0; padding: 3px 0; text-align: start; }
+  .stack td::before { content: attr(data-l); font-weight: 600; }
+  .stack td:empty { display: none; }
+}
+
+@media print {
+  .no-print { display: none !important; }
+  .band { padding-block: 16px; }
+}
+</style>
+<style>/* anyverse.css */
+/* ============================================================
+   ANYVERSE · IDENTIDAD VISUAL DE ESTA CANDIDATURA
+   VOICE   sobrio, técnico, adulto
+   IDEA    "física, no apariencia": de la luz al sensor
+   COLOUR  bandas que alternan negro carbón y blanco; un único
+           acento turquesa; el espectro visible solo en la luz
+   TYPE    Poppins (titulares, 600) + Roboto (texto) + Roboto Mono
+   LAYOUT  cabecera negra fija, portada oscura con resplandor,
+           columnas numeradas 01–04, tarjetas con icono de línea
+   Inspirado en el lenguaje visual de anyverse.ai sin copiar
+   logotipos, imágenes ni recursos: todo es original.
+   ============================================================ */
+:root {
+  --dark: #111111; --dark2: #181818; --dark3: #232323;
+  --white: #ffffff; --paper: #f4f4f4;
+  --ink: #111111; --ink2: #444444; --mute: #6b6b6b;
+  --on-dark: #ffffff; --on-dark2: #d0d0d0; --on-dark3: #9a9a9a;
+  --teal: #4cbba3; --teal-ink: #1f7f6a; --teal-dim: rgba(76,187,163,.14);
+  --line: #e4e4e4; --line-d: #2c2c2c;
+  --head: Poppins, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --body: Roboto, "Segoe UI", Helvetica, Arial, sans-serif;
+  --mono: "Roboto Mono", Menlo, Consolas, monospace;
+  --focus: var(--teal);
+  color-scheme: light;
+}
+body { background: var(--white); color: var(--ink); font: 17px/1.6 var(--body); }
+h1, h2, h3, h4 { font-family: var(--head); font-weight: 600; letter-spacing: -.01em; }
+.wrap { max-width: 1180px; }
+
+/* ---------- Cabecera ---------- */
+.top { position: sticky; top: 0; z-index: 50; background: var(--dark); color: var(--on-dark); transition: box-shadow .3s; }
+.top.is-scrolled { box-shadow: 0 1px 0 var(--line-d), 0 8px 24px rgba(0,0,0,.35); }
+.top-in { max-width: 1180px; margin-inline: auto; padding: 14px max(5vw,16px); display: flex; align-items: center; gap: 28px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font: 600 15px var(--head); letter-spacing: .14em; text-transform: uppercase; color: var(--teal); }
+.mark { display: inline-flex; gap: 3px; align-items: flex-end; }
+.mark i { display: block; width: 4px; background: var(--teal); border-radius: 1px; }
+.mark i:nth-child(1) { height: 10px; opacity: .55; } .mark i:nth-child(2) { height: 16px; opacity: .8; } .mark i:nth-child(3) { height: 22px; }
+.top nav { margin-left: auto; display: flex; gap: 26px; }
+.top nav a { font: 400 14px var(--head); color: var(--on-dark); text-decoration: none; letter-spacing: -.2px; }
+.top nav a:hover { color: var(--teal); }
+@media (max-width: 900px) { .top nav { display: none; } .top .btn-sm { margin-left: auto; } }
+
+/* ---------- Botones y enlaces ---------- */
+.btn { display: inline-block; background: var(--teal); color: #fff; font: 600 15px var(--head); letter-spacing: -.2px; padding: 13px 26px; border-radius: 4px; text-decoration: none; transition: background .2s, transform .2s; }
+.btn:hover { background: #3fa891; transform: translateY(-1px); }
+.btn-sm { padding: 10px 20px; font-size: 14px; }
+.link { color: var(--teal); font: 500 15px var(--head); text-decoration: none; }
+.link span { display: inline-block; transition: transform .2s; }
+.link:hover span { transform: translateX(4px); }
+.light-band .link { color: var(--teal-ink); }
+
+/* ---------- Bandas ---------- */
+.dark { background: var(--dark); color: var(--on-dark); }
+.light-band { background: var(--white); }
+.light-band + .light-band { border-top: 1px solid var(--line); }
+.eyebrow { font: 500 14px var(--head); letter-spacing: .04em; text-transform: uppercase; color: var(--teal); margin-bottom: 14px; }
+.light-band .eyebrow { color: var(--teal-ink); }
+h2 { font-size: clamp(28px, 3.4vw, 40px); line-height: 1.2; max-width: 22ch; }
+.intro { margin-top: 18px; max-width: 64ch; font-size: 18px; color: var(--ink2); }
+.dark .intro { color: var(--on-dark2); }
+.src { margin-top: 34px; font-size: 13px; color: var(--mute); }
+
+/* ---------- Portada ---------- */
+.hero { position: relative; overflow: hidden; padding-block: clamp(56px, 8vw, 120px); background:
+  radial-gradient(60% 70% at 0% 0%, rgba(76,187,163,.16), transparent 70%),
+  radial-gradient(40% 50% at 100% 100%, rgba(76,187,163,.06), transparent 70%), var(--dark); }
+.hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(28px, 5vw, 72px); align-items: center; }
+.hero .eyebrow { font-size: 13px; }
+.hero h1 { font-size: clamp(34px, 4.4vw, 52px); line-height: 1.12; font-weight: 700; }
+.hero h1 em { font-style: normal; color: var(--teal); }
+.lead { margin-top: 22px; font-size: 19px; color: var(--on-dark2); max-width: 54ch; }
+.lead strong { color: var(--on-dark); font-weight: 500; }
+.btns { margin-top: 34px; display: flex; flex-wrap: wrap; align-items: center; gap: 22px 30px; }
+.light svg { width: 100%; }
+.light figcaption { margin-top: 10px; font: 12px var(--mono); color: var(--on-dark3); }
+.light .grid path { stroke: #ffffff; stroke-opacity: .05; }
+.light .rays path { fill: none; stroke-width: 1.6; stroke-opacity: .9; stroke-dasharray: 100; stroke-dashoffset: 0; }
+.light .src { fill: #fff; }
+.light .lens { fill: rgba(255,255,255,.05); stroke: #d0d0d0; stroke-opacity: .55; }
+.light .px rect { fill: #262626; stroke: #3a3a3a; }
+.light .px rect.hit { fill: var(--teal); fill-opacity: .55; }
+.light .lab text { font: 11px var(--mono); fill: var(--on-dark3); letter-spacing: .04em; text-transform: uppercase; }
+@media (prefers-reduced-motion: no-preference) {
+  .light .rays path { stroke-dashoffset: 100; animation: ray 2.4s cubic-bezier(.4,0,.2,1) var(--d) forwards; }
+  .light .px rect { animation: px 3.2s ease-in-out calc(1.6s + var(--i) * .25s) infinite; }
+}
+@keyframes ray { to { stroke-dashoffset: 0; } }
+@keyframes px { 0%, 100% { fill: #262626; } 45% { fill: var(--teal); fill-opacity: .8; } }
+@media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; } }
+
+/* ---------- 01–04 ---------- */
+.nums { margin-top: 54px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 36px; }
+.nums .n, .obs .n { display: block; font: 400 40px/1 var(--head); color: var(--teal); margin-bottom: 16px; }
+.nums h3 { font-size: 17px; line-height: 1.35; margin-bottom: 12px; }
+.nums p { font-size: 15px; color: var(--ink2); }
+@media (max-width: 980px) { .nums { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .nums { grid-template-columns: 1fr; } }
+
+/* ---------- Cadena de percepción ---------- */
+.chain { margin-top: 48px; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 56px); align-items: start; }
+.step { all: unset; box-sizing: border-box; cursor: pointer; display: grid; grid-template-columns: 52px 1fr; gap: 14px; width: 100%; padding: 18px 0; border-top: 1px solid var(--line-d); }
+.steps li:last-child .step { border-bottom: 1px solid var(--line-d); }
+.step .k { font: 500 14px var(--mono); color: var(--on-dark3); padding-top: 3px; transition: color .3s; }
+.step b { display: block; font: 600 17px var(--head); color: var(--on-dark2); transition: color .3s; }
+.step .st > span { display: block; margin-top: 4px; font-size: 15px; color: var(--on-dark3); }
+.step[aria-pressed="true"] .k, .step[aria-pressed="true"] b { color: var(--teal); }
+.step[aria-pressed="true"] .st > span { color: var(--on-dark2); }
+.step:focus-visible { outline: 2px solid var(--teal); outline-offset: 4px; }
+
+.ocr-frame { background: var(--dark2); border: 1px solid var(--line-d); border-radius: 6px; padding: 18px; }
+.ocr-bar { display: flex; justify-content: space-between; font: 12px var(--mono); color: var(--on-dark3); padding-bottom: 14px; }
+.ocr-st { color: var(--teal); }
+.ocr-page { position: relative; background: #e9e6df; border-radius: 3px; padding: 22px 20px; display: grid; gap: 11px; transform: rotate(-2.5deg) skewX(-2deg); filter: brightness(.82); transition: transform .8s, filter .8s; overflow: hidden; }
+.ocr-page::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 40%, rgba(0,0,0,.22) 75%); transition: opacity .8s; }
+.ln { display: block; height: 7px; width: var(--w); background: #8d8a84; border-radius: 2px; transition: background .5s, box-shadow .5s; }
+.scan { position: absolute; left: 0; right: 0; height: 2px; top: 0; background: var(--teal); box-shadow: 0 0 12px var(--teal); opacity: 0; }
+.ocr-out { margin-top: 16px; padding: 14px; border: 1px dashed var(--line-d); border-radius: 4px; display: grid; gap: 9px; opacity: .25; transition: opacity .6s; }
+.ocr-out .ln { background: var(--teal); opacity: .75; }
+[data-step="1"] .ocr-page { opacity: .35; }
+[data-step="3"] .ocr-page, [data-step="4"] .ocr-page { transform: none; filter: none; }
+[data-step="3"] .ocr-page::after, [data-step="4"] .ocr-page::after { opacity: 0; }
+[data-step="3"] .ocr-page .ln { background: #3b3b3b; box-shadow: 0 0 0 3px rgba(76,187,163,.35); }
+[data-step="4"] .ocr-page .ln { background: #3b3b3b; }
+[data-step="4"] .ocr-out { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) { [data-step="3"] .scan { animation: scan 1.6s ease-in-out infinite; } }
+@keyframes scan { 0% { top: 0; opacity: 1; } 100% { top: 100%; opacity: 1; } }
+.ocr figcaption { margin-top: 10px; font: 12px var(--mono); color: var(--on-dark3); }
+.lesson { margin: 44px 0 0; padding-left: 22px; border-left: 3px solid var(--teal); max-width: 70ch; font: 400 19px/1.55 var(--head); color: var(--on-dark); }
+.pipe-foot { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; }
+@media (max-width: 860px) { .chain { grid-template-columns: 1fr; } }
+
+/* ---------- Etiquetas y huecos ---------- */
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tags span { font: 12px var(--mono); padding: 3px 9px; border-radius: 3px; background: var(--paper); color: var(--ink2); }
+.dark .tags span { background: var(--dark3); color: var(--on-dark2); }
+.ts-pending { font: 12px var(--mono); border-color: var(--teal); color: var(--teal); }
+.light-band .ts-pending { color: var(--teal-ink); }
+
+/* ---------- Proyectos ---------- */
+.cards { margin-top: 48px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.card { position: relative; display: flex; flex-direction: column; gap: 10px; padding: 28px 26px; background: var(--white); border: 1px solid var(--line); border-radius: 6px; transition: border-color .25s, transform .25s, box-shadow .25s; }
+.card:hover { border-color: var(--teal); transform: translateY(-3px); box-shadow: 0 14px 30px rgba(0,0,0,.06); }
+.ico { width: 34px; height: 34px; fill: none; stroke: var(--teal-ink); stroke-width: 1.4; stroke-linejoin: round; stroke-linecap: round; margin-bottom: 6px; }
+.chip { position: absolute; top: 28px; right: 24px; font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--mute); }
+.chip.realizado { color: var(--teal-ink); }
+.card h3 { font-size: 18px; line-height: 1.3; padding-right: 64px; }
+.card p { font-size: 15px; color: var(--ink2); }
+.card .enf { color: var(--ink); border-left: 2px solid var(--teal); padding-left: 12px; }
+.card .mini { font-size: 13px; color: var(--mute); }
+.slot { margin-top: auto; padding: 10px 12px; border: 1px dashed #c9c9c9; border-radius: 4px; font: 12px var(--mono) !important; color: var(--mute) !important; }
+figure.slot img { border-radius: 3px; }
+@media (max-width: 980px) { .cards { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .cards { grid-template-columns: 1fr; } }
+
+/* ---------- Observar ---------- */
+.obs { margin-top: 48px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 36px; }
+.obs li { padding: 26px 0; border-top: 1px solid var(--line-d); }
+.obs .n { font-size: 28px; margin-bottom: 12px; }
+.obs h3 { font-size: 17px; margin-bottom: 8px; }
+.obs p { font-size: 15px; color: var(--on-dark2); }
+@media (max-width: 900px) { .obs { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .obs { grid-template-columns: 1fr; } }
+
+/* ---------- Estancia ---------- */
+.spec { margin-top: 40px; display: grid; grid-template-columns: repeat(4, 1fr); border-top: 2px solid var(--ink); }
+.spec > div { padding: 18px 20px 18px 0; border-bottom: 1px solid var(--line); }
+.spec dt, .reqs dt, .ct dt { font: 500 12px var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--teal-ink); margin-bottom: 6px; }
+.spec dd { font: 500 16px/1.4 var(--head); }
+@media (max-width: 860px) { .spec { grid-template-columns: 1fr 1fr; } }
+.isnot { margin-top: 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.isnot > div { background: var(--paper); border-radius: 6px; padding: 24px 26px; }
+.isnot h3 { font-size: 17px; margin-bottom: 12px; }
+.isnot li { position: relative; padding: 6px 0 6px 26px; font-size: 15px; color: var(--ink2); }
+.isnot li::before { position: absolute; left: 0; top: 6px; font-family: var(--mono); font-weight: 500; }
+.yes li::before { content: "+"; color: var(--teal-ink); }
+.no li::before { content: "–"; color: var(--mute); }
+.h3 { margin-top: 48px; font-size: 20px; }
+.reqs { margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px 28px; }
+.reqs dd { font-size: 15px; color: var(--ink2); }
+.perfil { display: grid; grid-template-columns: 1fr 1.3fr; gap: 0 56px; }
+.lang { padding: 16px 0; border-bottom: 1px solid var(--line); }
+.lang-h { display: flex; justify-content: space-between; align-items: baseline; }
+.lang-h b { font: 600 16px var(--head); }
+.lang-h span { font: 500 13px var(--mono); color: var(--teal-ink); }
+.scale { margin-top: 10px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 3px; }
+.scale i { height: 22px; background: #ececec; border-radius: 2px; display: grid; place-items: center; font: normal 10px var(--mono); color: var(--mute); }
+.scale i.on { background: var(--teal); color: #fff; }
+.scale i.part { background: var(--teal-dim); color: var(--teal-ink); }
+.lang p { margin-top: 8px; font-size: 14px; color: var(--mute); }
+.skills > div { padding: 16px 0; border-bottom: 1px solid var(--line); }
+.skills h4 { font-size: 15px; margin-bottom: 4px; }
+.skills p { font-size: 14px; color: var(--ink2); }
+@media (max-width: 860px) { .isnot, .perfil { grid-template-columns: 1fr; } }
+
+/* ---------- Contacto y pie ---------- */
+.contact { background: radial-gradient(50% 80% at 100% 0%, rgba(76,187,163,.14), transparent 70%), var(--dark); }
+.contact-in { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; }
+.contact .btn { margin-top: 30px; }
+.ct > div { padding: 16px 0; border-bottom: 1px solid var(--line-d); }
+.ct dt { color: var(--teal); }
+.ct dd { font: 500 17px var(--head); color: var(--on-dark); overflow-wrap: anywhere; }
+.ct a { text-decoration: none; } .ct a:hover { color: var(--teal); }
+@media (max-width: 860px) { .contact-in { grid-template-columns: 1fr; } }
+.foot { background: #0b0b0b; color: var(--on-dark3); padding: 34px max(5vw,16px); border-top: 1px solid var(--line-d); font-size: 13px; }
+.foot .wrap { display: flex; flex-wrap: wrap; gap: 12px 40px; justify-content: space-between; align-items: center; }
+.foot-name { display: flex; align-items: center; gap: 10px; font: 500 13px var(--head); color: var(--on-dark2); }
+.foot .mark i { width: 3px; } .foot .mark i:nth-child(1) { height: 7px; } .foot .mark i:nth-child(2) { height: 11px; } .foot .mark i:nth-child(3) { height: 15px; }
+#aviso { max-width: 70ch; }
+
+/* ---------- Lo que les diferencia ---------- */
+.dark + .dark { border-top: 1px solid var(--line-d); }
+.spec-demo { margin-top: 44px; background: var(--dark2); border: 1px solid var(--line-d); border-radius: 6px; padding: clamp(18px, 3vw, 32px); }
+.sd-tabs { display: inline-flex; gap: 4px; padding: 4px; background: #0c0c0c; border: 1px solid var(--line-d); border-radius: 6px; flex-wrap: wrap; }
+.sd-tab { all: unset; cursor: pointer; padding: 9px 16px; border-radius: 4px; font: 500 14px var(--head); color: var(--on-dark3); transition: background .25s, color .25s; }
+.sd-tab[aria-pressed="true"] { background: var(--teal); color: #fff; }
+.sd-tab:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+.sd-fig { margin-top: 22px; }
+.sd { width: 100%; max-width: 860px; display: block; margin-inline: auto; }
+.sd .ax { stroke: #3a3a3a; } .sd .tick { font: 11px var(--mono); fill: var(--on-dark3); }
+.sd .nir { fill: rgba(255,255,255,.03); }
+.sd .nirl { font: 11px var(--mono); fill: var(--on-dark3); letter-spacing: .04em; text-transform: uppercase; }
+.sd .b { transform-box: fill-box; transform-origin: 50% 100%; transform: scaleY(.02); opacity: .25; transition: transform .7s cubic-bezier(.3,.7,.2,1) calc(var(--i) * 14ms), opacity .5s; }
+.sd .rgb { transform-box: fill-box; transform-origin: 50% 100%; transition: transform .6s cubic-bezier(.3,.7,.2,1), opacity .5s; opacity: .9; }
+.sd .curve { fill: none; stroke: #fff; stroke-width: 1.5; stroke-dasharray: 1400; stroke-dashoffset: 1400; transition: stroke-dashoffset 1.4s ease .3s; }
+.sd[data-mode="spec"] .b { transform: scaleY(1); opacity: .92; }
+.sd[data-mode="spec"] .rgb { transform: scaleY(.02); opacity: 0; }
+.sd[data-mode="spec"] .curve { stroke-dashoffset: 0; }
+.sd-fig figcaption { margin-top: 12px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; font-size: 15px; color: var(--on-dark2); }
+.sd-note { font: 12px var(--mono); color: var(--on-dark3); }
+.sd-chain { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 8px; }
+.sd-chain li { position: relative; font: 12px var(--mono); padding: 6px 12px; border: 1px solid var(--line-d); border-radius: 3px; color: var(--on-dark3); transition: color .4s, border-color .4s, background .4s; transition-delay: calc(var(--i, 0) * 90ms); }
+.spec-demo.is-spec .sd-chain li { color: var(--on-dark); border-color: rgba(76,187,163,.6); background: rgba(76,187,163,.08); }
+.dif { margin-top: 48px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; }
+.dif .n { display: block; font: 400 34px/1 var(--head); color: var(--teal); margin-bottom: 14px; }
+.dif h3 { font-size: 17px; margin-bottom: 10px; }
+.dif p { font-size: 15px; color: var(--on-dark2); }
+.bridge { margin-top: 44px; padding-left: 22px; border-left: 3px solid var(--teal); max-width: 70ch; font: 400 19px/1.55 var(--head); }
+@media (max-width: 860px) { .dif { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<a class="ts-skip" href="#main">Saltar al contenido</a>
+
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#inicio"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="full-name">Nicolás Herguera</span></a>
+    <nav aria-label="Secciones">
+      <a href="#porque">Motivación</a>
+      <a href="#diferencia">Lo que les diferencia</a>
+      <a href="#percepcion">Proyecto destacado</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#estancia">La estancia</a>
+    </nav>
+    <a class="btn btn-sm" href="#contacto">Contacto</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ===== Portada (oscura, con resplandor turquesa) ===== -->
+<section class="hero dark band" id="inicio" aria-labelledby="h-hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Candidatura · Estancia de observación · Marzo de 2027</p>
+      <h1 id="h-hero">Comprender cómo <em>ve</em> una máquina, empezando por la física</h1>
+      <p class="lead">Me llamo <strong class="full-name">Nicolás Herguera</strong>, curso <span data-ts="curso"></span> en el <span data-ts="centro"></span> y solicito una <strong>estancia educativa de observación de tres días</strong> en Anyverse.</p>
+      <div class="btns">
+        <a class="btn" href="#percepcion">Ver mi proyecto de percepción</a>
+        <a class="link" href="#estancia">Qué solicito exactamente <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <figure class="light">
+      <svg viewBox="0 0 620 420" role="img" aria-labelledby="ls-t"><title id="ls-t">Esquema: una fuente de luz emite rayos de distintas longitudes de onda que atraviesan una óptica y llegan a la matriz de píxeles de un sensor.</title><defs><linearGradient id="spec" x1="0" x2="1"><stop offset="0" stop-color="#7b5cff"/><stop offset=".2" stop-color="#4f7dff"/><stop offset=".4" stop-color="#2fb3e0"/><stop offset=".55" stop-color="#4cbba3"/><stop offset=".7" stop-color="#9bd44c"/><stop offset=".85" stop-color="#f2c23a"/><stop offset="1" stop-color="#f2683a"/></linearGradient><radialGradient id="glow"><stop offset="0" stop-color="#4cbba3" stop-opacity=".55"/><stop offset="1" stop-color="#4cbba3" stop-opacity="0"/></radialGradient></defs><g class="grid"><path d="M20 20V360"/><path d="M60 20V360"/><path d="M100 20V360"/><path d="M140 20V360"/><path d="M180 20V360"/><path d="M220 20V360"/><path d="M260 20V360"/><path d="M300 20V360"/><path d="M340 20V360"/><path d="M380 20V360"/><path d="M420 20V360"/><path d="M460 20V360"/><path d="M500 20V360"/><path d="M540 20V360"/><path d="M580 20V360"/><path d="M20 20H600"/><path d="M20 60H600"/><path d="M20 100H600"/><path d="M20 140H600"/><path d="M20 180H600"/><path d="M20 220H600"/><path d="M20 260H600"/><path d="M20 300H600"/><path d="M20 340H600"/></g><g class="rays"><path class="r" pathLength="100" d="M80 190L300 110L512 203" stroke="#7b5cff" style="--d:0.00s"/><path class="r" pathLength="100" d="M80 190L300 143L512 205.5" stroke="#4f7dff" style="--d:0.18s"/><path class="r" pathLength="100" d="M80 190L300 176L512 208" stroke="#2fb3e0" style="--d:0.36s"/><path class="r" pathLength="100" d="M80 190L300 209L512 210.5" stroke="#4cbba3" style="--d:0.54s"/><path class="r" pathLength="100" d="M80 190L300 242L512 213" stroke="#9bd44c" style="--d:0.72s"/><path class="r" pathLength="100" d="M80 190L300 275L512 215.5" stroke="#f2c23a" style="--d:0.90s"/><path class="r" pathLength="100" d="M80 190L300 308L512 218" stroke="#f2683a" style="--d:1.08s"/></g><circle cx="80" cy="190" r="46" fill="url(#glow)"/><circle class="src" cx="80" cy="190" r="9"/><ellipse class="lens" cx="300" cy="209" rx="13" ry="118"/><g class="px"><rect x="510" y="124" width="15" height="15" rx="2" class="" style="--i:0"/><rect x="529" y="124" width="15" height="15" rx="2" class="" style="--i:1"/><rect x="548" y="124" width="15" height="15" rx="2" class="" style="--i:2"/><rect x="567" y="124" width="15" height="15" rx="2" class="" style="--i:3"/><rect x="510" y="143" width="15" height="15" rx="2" class="" style="--i:4"/><rect x="529" y="143" width="15" height="15" rx="2" class="" style="--i:5"/><rect x="548" y="143" width="15" height="15" rx="2" class="" style="--i:6"/><rect x="567" y="143" width="15" height="15" rx="2" class="" style="--i:0"/><rect x="510" y="162" width="15" height="15" rx="2" class="" style="--i:1"/><rect x="529" y="162" width="15" height="15" rx="2" class="" style="--i:2"/><rect x="548" y="162" width="15" height="15" rx="2" class="" style="--i:3"/><rect x="567" y="162" width="15" height="15" rx="2" class="" style="--i:4"/><rect x="510" y="181" width="15" height="15" rx="2" class="" style="--i:5"/><rect x="529" y="181" width="15" height="15" rx="2" class="" style="--i:6"/><rect x="548" y="181" width="15" height="15" rx="2" class="" style="--i:0"/><rect x="567" y="181" width="15" height="15" rx="2" class="" style="--i:1"/><rect x="510" y="200" width="15" height="15" rx="2" class="hit" style="--i:2"/><rect x="529" y="200" width="15" height="15" rx="2" class="hit" style="--i:3"/><rect x="548" y="200" width="15" height="15" rx="2" class="hit" style="--i:4"/><rect x="567" y="200" width="15" height="15" rx="2" class="hit" style="--i:5"/><rect x="510" y="219" width="15" height="15" rx="2" class="" style="--i:6"/><rect x="529" y="219" width="15" height="15" rx="2" class="" style="--i:0"/><rect x="548" y="219" width="15" height="15" rx="2" class="" style="--i:1"/><rect x="567" y="219" width="15" height="15" rx="2" class="" style="--i:2"/><rect x="510" y="238" width="15" height="15" rx="2" class="" style="--i:3"/><rect x="529" y="238" width="15" height="15" rx="2" class="" style="--i:4"/><rect x="548" y="238" width="15" height="15" rx="2" class="" style="--i:5"/><rect x="567" y="238" width="15" height="15" rx="2" class="" style="--i:6"/><rect x="510" y="257" width="15" height="15" rx="2" class="" style="--i:0"/><rect x="529" y="257" width="15" height="15" rx="2" class="" style="--i:1"/><rect x="548" y="257" width="15" height="15" rx="2" class="" style="--i:2"/><rect x="567" y="257" width="15" height="15" rx="2" class="" style="--i:3"/><rect x="510" y="276" width="15" height="15" rx="2" class="" style="--i:4"/><rect x="529" y="276" width="15" height="15" rx="2" class="" style="--i:5"/><rect x="548" y="276" width="15" height="15" rx="2" class="" style="--i:6"/><rect x="567" y="276" width="15" height="15" rx="2" class="" style="--i:0"/></g><g class="lab"><text x="80" y="300" text-anchor="middle">fuente de luz</text><text x="300" y="356" text-anchor="middle">óptica</text><text x="548" y="314" text-anchor="middle">sensor</text></g><rect x="140" y="384" width="340" height="6" rx="3" fill="url(#spec)"/><g class="lab"><text x="140" y="410">400 nm</text><text x="480" y="410" text-anchor="end">700 nm</text><text x="310" y="410" text-anchor="middle">longitud de onda</text></g></svg>
+      <figcaption>De la luz al sensor: la cadena física que quiero aprender a entender.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===== Motivación (blanca, 01–04) ===== -->
+<section class="band light-band" id="porque" aria-labelledby="h-porque">
+  <div class="wrap">
+    <p class="eyebrow">Por qué Anyverse</p>
+    <h2 id="h-porque">Parecer real no es suficiente: tiene que ser físicamente correcto</h2>
+    <p class="intro">Esa idea, que resume el enfoque de Anyverse, es la que me ha llevado a escribirles. Estas son mis razones, por orden de importancia.</p>
+    <div class="nums" id="porque-list" data-reveal></div>
+    <p class="src">La información sobre Anyverse procede de su web pública, anyverse.ai.</p>
+  </div>
+</section>
+
+<!-- ===== Lo que les diferencia (oscura) ===== -->
+<section class="band dark" id="diferencia" aria-labelledby="h-dif">
+  <div class="wrap">
+    <p class="eyebrow">Lo que les diferencia</p>
+    <h2 id="h-dif">No simulan cómo ve una persona, sino cómo mide un sensor</h2>
+    <p class="intro">La mayoría de los motores gráficos y de los modelos generativos están optimizados para el ojo humano: calculan tres canales de color y buscan una imagen convincente. Según explica su propia web, Anyverse parte de la física de la luz.</p>
+    <div class="spec-demo">
+      <div class="sd-tabs" role="group" aria-label="Modo de simulación">
+        <button type="button" class="sd-tab" data-mode="rgb" aria-pressed="true">Motor convencional · RGB</button>
+        <button type="button" class="sd-tab" data-mode="spec" aria-pressed="false">Simulación espectral</button>
+      </div>
+      <figure class="sd-fig">
+        <svg id="sd" class="sd" data-mode="rgb" viewBox="0 0 720 300" role="img" aria-labelledby="sd-t"><title id="sd-t">Comparación ilustrativa: un motor RGB representa la luz con tres canales de color; una simulación espectral la calcula en muchas longitudes de onda, incluido el infrarrojo cercano.</title></svg>
+        <figcaption><span id="sd-cap">Tres canales: rojo, verde y azul. Lo que queda fuera del visible no existe.</span><span class="sd-note">Esquema ilustrativo, no datos reales.</span></figcaption>
+      </figure>
+      <ul class="sd-chain" role="list" aria-label="Cadena simulada en modo espectral">
+        <li>escena</li><li>luz por longitud de onda</li><li>materiales</li><li>óptica</li><li>respuesta espectral</li><li>ruido</li><li>procesado (ISP)</li><li>dato</li>
+      </ul>
+    </div>
+    <div class="dif" id="dif-list" data-reveal></div>
+    <p class="bridge" id="dif-bridge"></p>
+    <p class="src">Fuente: anyverse.ai (inicio, preguntas frecuentes y página Technology).</p>
+  </div>
+</section>
+
+<!-- ===== Proyecto destacado (oscura) ===== -->
+<section class="band dark" id="percepcion" aria-labelledby="h-perc">
+  <div class="wrap">
+    <p class="eyebrow">Proyecto destacado</p>
+    <h2 id="h-perc">Percepción aplicada a documentos</h2>
+    <p class="intro">Un programa propio, que se ejecuta en local en mi ordenador, para organizar mis deberes de francés. Su interés técnico está en la cadena que va de una fotografía a un texto comprensible.</p>
+    <div class="chain">
+      <ol class="steps" id="steps" role="list"></ol>
+      <figure class="ocr" aria-labelledby="ocr-cap">
+        <div class="ocr-frame" id="ocr" data-step="1" aria-hidden="true">
+          <div class="ocr-bar"><span>captura_014.jpg</span><span class="ocr-st">sin procesar</span></div>
+          <div class="ocr-page">
+            <span class="ln" style="--w:92%"></span><span class="ln" style="--w:80%"></span><span class="ln" style="--w:88%"></span>
+            <span class="ln" style="--w:66%"></span><span class="ln" style="--w:90%"></span><span class="ln" style="--w:74%"></span>
+            <span class="ln" style="--w:84%"></span><span class="ln" style="--w:52%"></span>
+            <span class="scan"></span>
+          </div>
+          <div class="ocr-out"><span class="ln" style="--w:86%"></span><span class="ln" style="--w:70%"></span><span class="ln" style="--w:42%"></span></div>
+        </div>
+        <figcaption id="ocr-cap">Esquema ilustrativo del funcionamiento, no una captura real.</figcaption>
+      </figure>
+    </div>
+    <blockquote class="lesson" id="leccion"></blockquote>
+    <div class="pipe-foot" id="pipe-foot"></div>
+  </div>
+</section>
+
+<!-- ===== Proyectos (blanca) ===== -->
+<section class="band light-band" id="proyectos" aria-labelledby="h-proy">
+  <div class="wrap">
+    <p class="eyebrow">Otros proyectos</p>
+    <h2 id="h-proy">Lo que he construido por iniciativa propia</h2>
+    <p class="intro" data-ts="nota_nivel"></p>
+    <div class="cards" id="proj-list"></div>
+  </div>
+</section>
+
+<!-- ===== Observar (oscura) ===== -->
+<section class="band dark" id="observar" aria-labelledby="h-obs">
+  <div class="wrap">
+    <p class="eyebrow">Durante los tres días</p>
+    <h2 id="h-obs">Lo que me gustaría observar</h2>
+    <p class="intro">Son áreas de interés, no condiciones. Me adaptaría con gusto a lo que el equipo considere posible y adecuado.</p>
+    <ol class="obs" id="obs-list" role="list" data-reveal></ol>
+  </div>
+</section>
+
+<!-- ===== La estancia (blanca) ===== -->
+<section class="band light-band" id="estancia" aria-labelledby="h-est">
+  <div class="wrap">
+    <p class="eyebrow">La estancia</p>
+    <h2 id="h-est">Qué solicito exactamente</h2>
+    <dl class="spec">
+      <div><dt>Modalidad</dt><dd data-ts="estancia.tipo"></dd></div>
+      <div><dt>Duración</dt><dd data-ts="estancia.duracion"></dd></div>
+      <div><dt>Periodo</dt><dd data-ts="estancia.periodo"></dd></div>
+      <div><dt>Fechas</dt><dd data-ts="estancia.fechas" data-ts-pendiente="las fija el centro escolar"></dd></div>
+    </dl>
+    <div class="isnot">
+      <div><h3>Qué es</h3><ul id="si-es" role="list" class="yes"></ul></div>
+      <div><h3>Qué no es</h3><ul id="no-es" role="list" class="no"></ul></div>
+    </div>
+    <h3 class="h3">Aspectos prácticos</h3>
+    <dl class="reqs" id="reqs"></dl>
+
+    <div class="perfil">
+      <div>
+        <h3 class="h3">Idiomas</h3>
+        <div id="idiomas" class="langs"></div>
+      </div>
+      <div>
+        <h3 class="h3">Conocimientos</h3>
+        <div id="conoc" class="skills"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Contacto (oscura) ===== -->
+<section class="band dark contact" id="contacto" aria-labelledby="h-ct">
+  <div class="wrap contact-in">
+    <div>
+      <p class="eyebrow">Contacto</p>
+      <h2 id="h-ct">Quedo a su disposición</h2>
+      <p class="intro">Si no fuera posible acoger a un alumno de ESO, les agradecería igualmente que me indicaran a quién podría dirigirme.</p>
+      <a class="btn" id="c-cta" href="#">Escribirme</a>
+    </div>
+    <dl class="ct">
+      <div><dt>Nombre</dt><dd data-ts="contacto.nombre"></dd></div>
+      <div><dt>Correo</dt><dd><a id="c-mail" data-ts="contacto.email"></a></dd></div>
+      <div><dt>Teléfono</dt><dd><a id="c-tel" data-ts="contacto.telefono"></a></dd></div>
+      <div><dt>Centro</dt><dd data-ts="centro"></dd></div>
+    </dl>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-name"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="full-name">Nicolás Herguera</span> · Tech Stage 2027</p>
+    <p id="aviso"></p>
+  </div>
+</footer>
+
+<script>/* ../shared/data/perfil.js */
+/* ============================================================
+   TECH STAGE 2027 · DATOS COMPARTIDOS
+   Fuente única de verdad para las cuatro webs y los correos.
+   Cambia un dato aquí y se actualiza en todas las páginas.
+
+   Reglas:
+   - null  = dato pendiente. La página muestra "Pendiente: …"
+             en lugar de inventarlo.
+   - evidencia: [] = todavía no hay capturas/fotos/vídeos.
+     Un proyecto sin evidencia se muestra con su hueco marcado.
+   - Nada de resultados inventados: el estado de cada proyecto
+     dice exactamente en qué punto está.
+   ============================================================ */
+window.TS = window.TS || {};
+
+TS.perfil = {
+  nombre: "Nicolás",
+  apellidos: "Herguera",
+  curso: "3.º de ESO",
+  centro: "Liceo Francés de Madrid (sede Conde de Orgaz)",
+  ciudad: "Madrid",
+  /* Contacto para las empresas: el propio alumno. */
+  contacto: {
+    nombre: "Nicolás Herguera",
+    relacion: "alumno",
+    email: "nicolas.herguera2@gmail.com",
+    telefono: "+34 676 65 18 52"
+  },
+  email: "nicolas.herguera2@gmail.com",      // = contacto.email (atajo para las plantillas)
+  telefono: "+34 676 65 18 52",              // = contacto.telefono
+  foto: null,               // pendiente: ruta a la imagen, p. ej. "../shared/img/jorge.jpg"
+  web: null,                // pendiente: dominio final
+
+  estancia: {
+    tipo: "Estancia educativa de observación (stage d'observation)",
+    duracion: "3 días",
+    periodo: "marzo de 2027",
+    fechas: null,           // pendiente: las fija el centro escolar
+    desplazamiento: "Puedo desplazarme por España y a otros países europeos.",
+    no_es: [
+      "Un puesto de trabajo",
+      "Unas prácticas universitarias o profesionales",
+      "Una participación directa en trabajo técnico"
+    ],
+    si_es: [
+      "Observar demostraciones, reuniones y procesos",
+      "Actividades supervisadas que la empresa considere adecuadas",
+      "Conocer de primera mano el trabajo de los profesionales"
+    ],
+    requisitos: [
+      { titulo: "Edad", texto: "Soy menor de edad; corresponde a la empresa confirmar si puede acoger a un alumno de ESO." },
+      { titulo: "Documentación escolar", texto: "El centro facilita el convenio o la documentación de la estancia." },
+      { titulo: "Autorización familiar", texto: "Mi familia aportará la autorización necesaria." },
+      { titulo: "Seguro", texto: "Cobertura del seguro escolar, a confirmar con el centro." },
+      { titulo: "Confidencialidad", texto: "Me comprometo a respetar las normas de confidencialidad y de acceso a las instalaciones." }
+    ]
+  },
+
+  /* Idiomas: presentados con honestidad. "nivel" usa el MCER.
+     rango = [desde, hasta] sobre la escala A1..C2 (índices 0..5). */
+  idiomas: [
+    { id: "es", nombre: "Español", nivel: "Nativo", rango: null,
+      detalle: "Lengua materna." },
+    { id: "fr", nombre: "Francés", nivel: "Bilingüe", rango: null,
+      detalle: "Escolarizado en el sistema educativo francés." },
+    { id: "en", nombre: "Inglés", nivel: "B1", rango: [2, 2],
+      detalle: "Buena comprensión oral; sigo desarrollando la expresión en conversaciones complejas." }
+  ],
+
+  /* Conocimientos: autodidactas y en desarrollo. */
+  nota_nivel: "Conocimientos autodidactas y en desarrollo, no experiencia profesional.",
+  conocimientos: [
+    { id: "programacion", titulo: "Programación",
+      items: ["Python", "Pygame", "HTML", "CSS", "JavaScript", "React", "Node.js", "Unity", "Roblox Studio (Luau)", "Desarrollo de videojuegos", "Desarrollo web", "Apps Android"] },
+    { id: "ia", titulo: "Inteligencia artificial",
+      items: ["Generación de modelos 3D con IA", "Generación de código con IA", "Generación de imágenes, vídeo y música", "Interés por agentes y automatización", "Interés por cómo funcionan los modelos", "Interés por cómo puede afectar la computación cuántica a la IA"] },
+    { id: "hardware", titulo: "Hardware",
+      items: ["Componentes de PC", "Montaje y configuración de ordenadores", "Reparación de aparatos", "Procesadores, tarjetas gráficas, memoria y almacenamiento"] },
+    { id: "fabricacion", titulo: "Fabricación digital",
+      items: ["Impresión 3D", "Modelado 3D", "Archivos STL y preparación de modelos", "Pruebas con materiales y procesos"] }
+  ],
+
+  intereses: [
+    "Inteligencia artificial", "Programación", "Hardware y arquitectura de ordenadores",
+    "Robótica", "Aeronáutica", "Ingeniería aeroespacial", "Aviones comerciales y militares",
+    "Propulsión y motores", "Sistemas de defensa", "Drones y sistemas autónomos",
+    "Fabricación digital e impresión 3D", "Modelado 3D", "Innovación tecnológica"
+  ],
+
+  /* Proyectos. estado: "realizado" | "en-curso" | "investigacion" | "sin-terminar"
+     evidencia: lista de { tipo: "imagen"|"video"|"enlace", src, alt }
+     pendiente: qué material falta para documentarlo. */
+  proyectos: [
+    {
+      id: "aviones-1-400",
+      titulo: "Modelos de aviones a escala 1:400",
+      estado: "en-curso",
+      resumen: "Diseño y fabricación de modelos de aeronaves a escala 1:400 mediante impresión 3D.",
+      objetivos: [
+        "Modelos visualmente precisos",
+        "Un máximo aproximado de cuatro colores",
+        "Optimizar cada modelo para imprimirlo",
+        "Reducir el número de piezas independientes",
+        "Investigar sistemas de ensamblaje",
+        "Empezar con PLA+ genérico"
+      ],
+      tecnologias: ["Modelado 3D", "STL", "Impresión 3D", "PLA+"],
+      evidencia: [],
+      pendiente: "Fotos de los modelos impresos y capturas del modelo 3D"
+    },
+    {
+      id: "ia-3d",
+      titulo: "De una idea a un modelo 3D con IA",
+      estado: "investigacion",
+      resumen: "Investigación sobre el uso de modelos de IA para generar objetos 3D imprimibles.",
+      objetivos: [
+        "A partir de fotografías",
+        "A partir de dibujos",
+        "A partir de descripciones de texto",
+        "Combinando imagen y texto",
+        "Objetivo: un flujo de trabajo que acabe en un modelo imprimible"
+      ],
+      tecnologias: ["IA generativa", "Modelado 3D", "Impresión 3D"],
+      evidencia: [],
+      pendiente: "Ejemplos: la entrada (foto, dibujo o texto) y el modelo resultante"
+    },
+    {
+      id: "juegos-pygame",
+      titulo: "Videojuegos con Python y Pygame",
+      estado: "realizado",
+      resumen: "Varios juegos inspirados en títulos clásicos, desarrollados para comprender su funcionamiento interno.",
+      lista: ["Estilo Google Dino", "Inspirado en Among Us", "Geometry Dash", "Pong con IA", "Pac-Man", "Breakout"],
+      objetivos: [
+        "Movimiento y colisiones",
+        "Inteligencia artificial sencilla",
+        "Interfaces y menús",
+        "Sistemas de puntuación",
+        "Mecánicas de juego",
+        "Gestión de estados"
+      ],
+      tecnologias: ["Python", "Pygame"],
+      evidencia: [],
+      pendiente: "Capturas o un vídeo corto de cada juego funcionando"
+    },
+    {
+      id: "web",
+      titulo: "Páginas web interactivas",
+      estado: "realizado",
+      resumen: "Páginas web interactivas y presentaciones educativas.",
+      objetivos: ["Páginas interactivas", "Presentaciones educativas"],
+      tecnologias: ["HTML", "CSS", "JavaScript"],
+      evidencia: [],
+      pendiente: "Capturas o enlaces a las páginas"
+    },
+    {
+      id: "web-los-naranjos",
+      titulo: "Web del Colegio Los Naranjos",
+      estado: "realizado",
+      resumen: "Desarrollé la práctica totalidad de las páginas de la web del Colegio Los Naranjos (Fuenlabrada), salvo la portada. Está prevista su reconstrucción completa.",
+      enlace: "https://colegio-losnaranjos.com",
+      objetivos: ["Casi todas las páginas de una web real, salvo la portada", "Próximo paso: rehacerla por completo"],
+      tecnologias: ["HTML", "CSS", "JavaScript"],   // pendiente: confirmar tecnologías usadas
+      evidencia: [],
+      pendiente: "Capturas de las páginas"
+    },
+    {
+      id: "escritura-3d",
+      titulo: "Impresora 3D que escribe con mi letra",
+      estado: "realizado",
+      resumen: "Adaptación de una impresora 3D para escribir a mano reproduciendo mi propia caligrafía.",
+      objetivos: ["Usar una impresora 3D como máquina de escribir", "Imitar mi propia caligrafía"],
+      tecnologias: ["Impresión 3D"],                  // pendiente: cómo lo haces (software, soporte del bolígrafo…)
+      evidencia: [],
+      pendiente: "Foto o vídeo escribiendo y una muestra comparada con tu letra"
+    },
+    {
+      id: "deberes-frances",
+      titulo: "Programa local para los deberes de francés",
+      estado: "realizado",
+      resumen: "Un programa propio, en local, que consulta mis deberes en Pronote, reconoce en las fotos de mi libro la página y las palabras de cada línea, y propone respuestas a las preguntas.",
+      objetivos: ["Conectarse a Pronote para leer los deberes", "Reconocer la página y el texto, línea a línea, en fotos del libro", "Generar respuestas a las preguntas"],
+      tecnologias: ["Reconocimiento de texto"],      // pendiente: lenguaje y herramientas usadas
+      evidencia: [],
+      pendiente: "Con qué lo programaste y una captura"
+    },
+    {
+      id: "juegos-js-unity",
+      titulo: "Videojuegos en JavaScript, Unity y Roblox Studio",
+      estado: "realizado",
+      resumen: "Además de Pygame, he hecho videojuegos con JavaScript, con Unity y con Roblox Studio (Luau).",
+      objetivos: [],                                  // pendiente: qué juegos
+      tecnologias: ["JavaScript", "Unity", "Roblox Studio", "Luau"],
+      evidencia: [],
+      pendiente: "Qué juegos son y capturas"
+    },
+    {
+      id: "app-android",
+      titulo: "Juego para Android (prueba)",
+      estado: "sin-terminar",
+      resumen: "Una prueba, sin terminar, para ver si era capaz de hacer un juego para Android.",
+      objetivos: ["Comprobar si podía llevar un juego a Android"],
+      tecnologias: ["Android"],                       // pendiente: con qué la hiciste
+      evidencia: [],
+      pendiente: "Con qué la hiciste y alguna captura"
+    }
+  ]
+};
+</script>
+<script>/* ../shared/data/textos.js */
+/* ============================================================
+   TECH STAGE 2027 · TEXTOS DE INTERFAZ COMPARTIDOS (i18n)
+   Etiquetas cortas que se repiten en todas las webs.
+   Cada página elige su idioma con <html lang="…">.
+   Los textos largos de cada empresa viven en su propia carpeta.
+   ============================================================ */
+window.TS = window.TS || {};
+
+TS.textos = {
+  es: {
+    pendiente: "Pendiente",
+    estado: { "realizado": "Realizado", "en-curso": "En curso", "investigacion": "En investigación", "sin-terminar": "Sin terminar" },
+    sin_evidencia: "Material por añadir",
+    nativo: "Nativo",
+    mcer: "Escala MCER",
+    contacto: "Contacto",
+    email: "Correo",
+    telefono: "Teléfono",
+    descargar_pdf: "Portfolio en PDF",
+    aviso: "Página personal de candidatura. No está afiliada, patrocinada ni respaldada por la empresa a la que se dirige."
+  },
+  fr: {
+    pendiente: "À compléter",
+    estado: { "realizado": "Réalisé", "en-curso": "En cours", "investigacion": "En recherche", "sin-terminar": "Inachevé" },
+    sin_evidencia: "Contenu à ajouter",
+    nativo: "Langue maternelle",
+    mcer: "Échelle CECRL",
+    contacto: "Contact",
+    email: "E-mail",
+    telefono: "Téléphone",
+    descargar_pdf: "Portfolio PDF",
+    aviso: "Page personnelle de candidature. Elle n'est ni affiliée, ni parrainée, ni approuvée par l'entreprise à laquelle elle s'adresse."
+  },
+  en: {
+    pendiente: "To be added",
+    estado: { "realizado": "Done", "en-curso": "In progress", "investigacion": "Researching", "sin-terminar": "Unfinished" },
+    sin_evidencia: "Material to be added",
+    nativo: "Native",
+    mcer: "CEFR scale",
+    contacto: "Contact",
+    email: "Email",
+    telefono: "Phone",
+    descargar_pdf: "PDF portfolio",
+    aviso: "Personal application page. It is not affiliated with, sponsored or endorsed by the company it is addressed to."
+  }
+};
+</script>
+<script>/* ../shared/js/core.js */
+/* ============================================================
+   TECH STAGE 2027 · NÚCLEO COMPARTIDO
+   Utilidades sin estilo propio. Cada web decide su marcado
+   pasando sus propias plantillas; el núcleo solo prepara datos,
+   escapa texto y gestiona los huecos pendientes.
+   Requiere: shared/data/perfil.js y shared/data/textos.js
+   ============================================================ */
+window.TS = window.TS || {};
+{
+  const lang = (document.documentElement.lang || "es").slice(0, 2);
+  const T = (TS.textos && (TS.textos[lang] || TS.textos.es)) || {};
+
+  /* Todo dato se trata como texto: nunca como HTML. */
+  const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  /* Hueco pendiente, visible y honesto. */
+  const pendiente = (que, cls = "ts-pending") =>
+    `<span class="${cls}">${esc(T.pendiente)}: ${esc(que)}</span>`;
+
+  /* Dato o hueco: valor(perfil.email, "correo de contacto") */
+  const valor = (v, que) => (v == null || v === "") ? pendiente(que) : esc(v);
+
+  /* Proyectos en el orden que pide cada web, con textos propios.
+     sel = [{ id, enfoque? }]  ->  proyecto + enfoque de la empresa */
+  const proyectos = sel => sel.map(s => {
+    const p = TS.perfil.proyectos.find(x => x.id === s.id);
+    if (!p) { console.warn("[TS] proyecto desconocido:", s.id); return null; }
+    return { ...p, ...s, estadoTxt: T.estado?.[p.estado] || p.estado, tieneEvidencia: p.evidencia.length > 0 };
+  }).filter(Boolean);
+
+  /* Rellena un contenedor: pinta(sel, items, plantilla) */
+  const pinta = (sel, items, tpl) => {
+    const el = typeof sel === "string" ? document.querySelector(sel) : sel;
+    if (el) el.innerHTML = items.map(tpl).join("");
+  };
+
+  /* Rellena [data-ts="ruta.del.dato"] con texto del perfil. */
+  const enlaza = (root = document) => {
+    root.querySelectorAll("[data-ts]").forEach(el => {
+      const ruta = el.dataset.ts;
+      const v = ruta.split(".").reduce((o, k) => o?.[k], TS.perfil);
+      el.innerHTML = valor(v, el.dataset.tsPendiente || ruta);
+    });
+  };
+
+  /* Revelado suave al hacer scroll. El contenido es visible
+     sin JS y con movimiento reducido: solo se añade la clase
+     si el navegador puede animar. */
+  const revela = (selector = "[data-reveal]") => {
+    const els = document.querySelectorAll(selector);
+    if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
+    }), { rootMargin: "0px 0px -10% 0px" });
+    els.forEach(el => { if (el.getBoundingClientRect().top > innerHeight) { el.classList.add("will-reveal"); io.observe(el); } });
+  };
+
+  Object.assign(TS, { lang, T, esc, pendiente, valor, proyectos, pinta, enlaza, revela });
+}
+</script>
+<script>/* contenido.js */
+/* ============================================================
+   ANYVERSE · CONTENIDO ESPECÍFICO
+   Qué proyectos se muestran, con qué enfoque y qué me gustaría
+   observar. Los datos personales vienen de shared/data/perfil.js.
+   Lo que se dice de Anyverse sale de su web pública
+   (anyverse.ai: inicio, Technology y About Us, consultadas el
+   4 de diciembre de 2026): nada más.
+   ============================================================ */
+window.TS = window.TS || {};
+
+TS.pagina = {
+  empresa: "Anyverse",
+
+  /* 01–04: por qué Anyverse (hechos públicos + interés propio) */
+  porque: [
+    { titulo: "Resultados que se pueden demostrar",
+      texto: "Anyverse colabora con Euro NCAP en la evaluación virtual de sistemas de monitorización del habitáculo y cuenta con la certificación TISAX de seguridad de la información. Quiero ver cómo se trabaja cuando un resultado no solo debe funcionar, sino poder demostrarse." },
+    { titulo: "Casi tres décadas de simulación",
+      texto: "La empresa procede de Next Limit, fundada en Madrid en 1998, autora de RealFlow, Maxwell Render y XFlow, y reconocida con un Premio de la Academia por logro técnico en 2008. Pocas empresas permiten observar una trayectoria así desde dentro." },
+    { titulo: "Percepción para máquinas autónomas",
+      texto: "Su plataforma da servicio a la monitorización del habitáculo, la conducción asistida y autónoma, la defensa y la robótica: cuatro ámbitos que figuran entre mis principales intereses." },
+    { titulo: "Ingeniería hecha en Madrid",
+      texto: "Una tecnología propia, desarrollada en Madrid y utilizada por fabricantes y proveedores de todo el mundo. Me permitiría conocer, cerca de casa, cómo trabaja un equipo técnico de primer nivel." }
+  ],
+
+
+  /* Lo que diferencia a Anyverse, según su propia web (inicio,
+     FAQ "How does Anyverse differ…" y Technology) */
+  diferencia: {
+    puntos: [
+      { titulo: "Espectral, no RGB", texto: "Su motor de render propio calcula la radiancia de cada rayo de luz longitud de onda a longitud de onda, en lugar de aproximar tres canales de color. Así puede simular también el infrarrojo cercano o el térmico." },
+      { titulo: "El sensor también se simula", texto: "No se limitan a la escena: modelan la óptica, la respuesta espectral, la exposición, el ruido y el procesado de imagen de cada cámara, LiDAR o radar. Una misma escena puede regenerarse con otro sensor." },
+      { titulo: "Determinista y verificable", texto: "Cada conjunto de datos es reproducible y llega con verdad de referencia exacta, píxel a píxel, por construcción. Eso permite validar un sistema con evidencias, no solo entrenarlo." }
+    ],
+    porque_me_importa: "Este enfoque es lo que me ha llevado a escribirles, y conecta directamente con el proyecto que presento a continuación."
+  },
+
+  /* Proyecto destacado contado como cadena de percepción.
+     Esquema ilustrativo: describe lo que hace el programa, no es
+     una captura real. */
+  pipeline: [
+    { k: "01", titulo: "Adquisición de la tarea", txt: "El programa se autentica en Pronote, la plataforma del centro, y recupera los deberes pendientes." },
+    { k: "02", titulo: "Captura", txt: "Recibe fotografías de las páginas del libro de francés, tomadas con el móvil y en condiciones de luz variables." },
+    { k: "03", titulo: "Reconocimiento", txt: "Identifica de qué página se trata y extrae el texto línea a línea mediante reconocimiento óptico de caracteres (OCR)." },
+    { k: "04", titulo: "Interpretación", txt: "A partir del texto reconocido, propone respuestas a las preguntas del ejercicio." }
+  ],
+  /* Lo que aprendí del proyecto, en términos de percepción */
+  leccion: "La parte más difícil no fue generar las respuestas, sino conseguir que el programa «viera» bien: una sombra, una página curvada o un reflejo bastan para que el reconocimiento falle. Por eso me interesa tanto el enfoque de Anyverse.",
+
+  /* Proyectos: orden y enfoque para Anyverse */
+  proyectos: [
+    { id: "ia-3d", icono: "cubo",
+      enfoque: "Encadenar modelos de IA desde una imagen o una descripción hasta un objeto físico: el camino inverso al de Anyverse, que parte de escenas 3D para generar imágenes." },
+    { id: "juegos-pygame", icono: "orbita",
+      enfoque: "Cada juego es, en el fondo, una pequeña simulación: un bucle que actualiza posiciones, detecta colisiones y aplica reglas en cada fotograma." },
+    { id: "aviones-1-400", icono: "avion",
+      enfoque: "Trasladar una geometría real a un modelo físico obliga a decidir qué detalles conservar, cómo se comporta el material y cómo se ensamblan las piezas." },
+    { id: "escritura-3d", icono: "trazo",
+      enfoque: "Automatizar una máquina para que reproduzca algo profundamente humano: mi propia caligrafía." },
+    { id: "web-los-naranjos", icono: "red",
+      enfoque: "Un proyecto que utilizan familias y profesores. Allí comprendí que un trabajo no termina cuando funciona en mi ordenador." },
+    { id: "juegos-js-unity", icono: "motor",
+      enfoque: "Los mismos problemas resueltos con otros lenguajes y motores: JavaScript, Unity y Roblox Studio (Luau)." }
+  ],
+
+  /* Lo que me gustaría observar en Anyverse */
+  observar: [
+    { titulo: "Del fotón al píxel", texto: "Cómo se modela una cámara, un LiDAR o un radar a nivel físico, y qué diferencia hay entre una imagen espectral y una imagen RGB." },
+    { titulo: "Generación procedimental", texto: "Cómo se construyen las bibliotecas de escenarios y cómo se controla la variabilidad: iluminación, clima, oclusiones o perfiles de ocupantes." },
+    { titulo: "Validación y verdad de referencia", texto: "Cómo se demuestra que un conjunto de datos sintéticos es fiable, y cómo se reduce la distancia entre simulación y realidad." },
+    { titulo: "Cálculo a gran escala", texto: "Cómo se reparte el renderizado en la nube para producir miles o millones de muestras." },
+    { titulo: "Normativa y seguridad", texto: "Cómo influyen marcos como Euro NCAP en el diseño de un producto, desde el primer requisito." },
+    { titulo: "El equipo por dentro", texto: "Cómo se coordinan ingeniería, producto y negocio, y con qué herramientas trabajan a diario." }
+  ]
+};
+</script>
+<script>/* anyverse.js */
+/* ============================================================
+   ANYVERSE · COMPORTAMIENTO Y PINTADO
+   Usa TS (núcleo compartido) con plantillas propias de esta web.
+   ============================================================ */
+{
+  const { perfil, pagina, esc, pinta, enlaza, proyectos, revela, T } = TS;
+  const min1 = s => s.charAt(0).toLowerCase() + s.slice(1);
+  const completo = [perfil.nombre, perfil.apellidos].filter(Boolean).join(" ");
+
+  enlaza();
+  document.querySelectorAll(".full-name").forEach(el => { el.textContent = completo; });
+  const ct = perfil.contacto || {};
+  const asunto = "?subject=" + encodeURIComponent("Estancia de observación en " + pagina.empresa);
+  const mail = document.getElementById("c-mail"), tel = document.getElementById("c-tel"), cta = document.getElementById("c-cta");
+  if (ct.email) { if (mail) mail.href = "mailto:" + ct.email + asunto; if (cta) cta.href = "mailto:" + ct.email + asunto; }
+  else if (cta) cta.hidden = true;
+  if (tel && ct.telefono) tel.href = "tel:" + ct.telefono.replace(/\s/g, "");
+  document.title = `${perfil.nombre} · Candidatura ${pagina.empresa}`;
+
+  /* Cabecera: se oscurece al desplazarse */
+  const top = document.querySelector(".top");
+  const sombra = () => top.classList.toggle("is-scrolled", scrollY > 8);
+  addEventListener("scroll", sombra, { passive: true }); sombra();
+
+  /* ---------- Motivación 01–04 ---------- */
+  pinta("#porque-list", pagina.porque, (p, i) => `
+    <article>
+      <span class="n">${String(i + 1).padStart(2, "0")}</span>
+      <h3>${esc(p.titulo)}</h3>
+      <p>${esc(p.texto)}</p>
+    </article>`);
+
+
+  /* ---------- Lo que les diferencia: RGB frente a espectral ---------- */
+  {
+    const D = pagina.diferencia;
+    pinta("#dif-list", D.puntos, (p, i) => `<article><span class="n">${String(i + 1).padStart(2, "0")}</span><h3>${esc(p.titulo)}</h3><p>${esc(p.texto)}</p></article>`);
+    document.getElementById("dif-bridge").textContent = D.porque_me_importa;
+
+    /* Longitud de onda (nm) -> color aproximado del visible */
+    const nm2rgb = l => {
+      let r = 0, g = 0, b = 0;
+      if (l < 440) { r = -(l - 440) / 60; b = 1; } else if (l < 490) { g = (l - 440) / 50; b = 1; }
+      else if (l < 510) { g = 1; b = -(l - 510) / 20; } else if (l < 580) { r = (l - 510) / 70; g = 1; }
+      else if (l < 645) { r = 1; g = -(l - 645) / 65; } else { r = 1; }
+      const f = l < 420 ? .4 + .6 * (l - 380) / 40 : l > 700 ? .4 + .6 * (780 - l) / 80 : 1;
+      return `rgb(${[r, g, b].map(v => Math.round(255 * Math.max(0, v * f) ** .8)).join(",")})`;
+    };
+    const svg = document.getElementById("sd");
+    const X0 = 40, X1 = 680, Y0 = 250, H = 200, L0 = 400, L1 = 1000;
+    const x = l => X0 + (l - L0) / (L1 - L0) * (X1 - X0);
+    /* Curva ilustrativa: luz diurna suavizada + un pico en el infrarrojo cercano (iluminación activa de habitáculo) */
+    const I = l => Math.min(1, .55 + .35 * Math.exp(-(((l - 560) / 120) ** 2)) - .25 * ((l - 700) / 300) * (l > 700) + .55 * Math.exp(-(((l - 940) / 18) ** 2)));
+    const paso = 15, w = (x(L0 + paso) - x(L0)) - 2;
+    let out = `<rect class="nir" x="${x(700)}" y="${Y0 - H - 20}" width="${X1 - x(700)}" height="${H + 20}"/>`;
+    out += `<text class="nirl" x="${x(850)}" y="${Y0 - H - 4}" text-anchor="middle">infrarrojo cercano</text>`;
+    let i = 0, pts = [];
+    for (let l = L0; l < L1; l += paso, i++) {
+      const c = l <= 700 ? nm2rgb(l + paso / 2) : `rgb(${Math.round(150 - (l - 700) / 4)},40,40)`;
+      const h = I(l + paso / 2) * H;
+      out += `<rect class="b" style="--i:${i}" x="${x(l) + 1}" y="${Y0 - h}" width="${w}" height="${h}" rx="1.5" fill="${c}"/>`;
+      pts.push(`${(x(l) + 1 + w / 2).toFixed(1)},${(Y0 - h - 6).toFixed(1)}`);
+    }
+    out += `<polyline class="curve" points="${pts.join(" ")}"/>`;
+    [["#3b6bff", 430, 500], ["#3fbf5a", 500, 580], ["#f0483a", 580, 690]].forEach(([c, a, b]) =>
+      out += `<rect class="rgb" x="${x(a) + 2}" y="${Y0 - H * .7}" width="${x(b) - x(a) - 4}" height="${H * .7}" rx="2" fill="${c}"/>`);
+    out += `<path class="ax" d="M${X0} ${Y0}H${X1}"/>`;
+    [400, 500, 600, 700, 800, 900, 1000].forEach(l => out += `<text class="tick" x="${x(l)}" y="${Y0 + 22}" text-anchor="middle">${l} nm</text>`);
+    svg.insertAdjacentHTML("beforeend", out);
+
+    const demo = document.querySelector(".spec-demo");
+    demo.querySelectorAll(".sd-chain li").forEach((li, k) => li.style.setProperty("--i", k));
+    const cap = document.getElementById("sd-cap");
+    const textos = {
+      rgb: "Tres canales: rojo, verde y azul. Lo que queda fuera del visible no existe.",
+      spec: "Cada longitud de onda se calcula por separado, también fuera del visible, y se sigue hasta la salida del sensor."
+    };
+    const tabs = [...demo.querySelectorAll(".sd-tab")];
+    let tocado = false;
+    const modo = m => {
+      svg.dataset.mode = m; demo.classList.toggle("is-spec", m === "spec"); cap.textContent = textos[m];
+      tabs.forEach(t => t.setAttribute("aria-pressed", String(t.dataset.mode === m)));
+    };
+    tabs.forEach(t => t.addEventListener("click", () => { tocado = true; modo(t.dataset.mode); }));
+    /* Pasa solo a espectral la primera vez que se ve, si no se pide movimiento reducido */
+    if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { io.disconnect(); setTimeout(() => { if (!tocado) modo("spec"); }, 1200); } }, { threshold: .5 });
+      io.observe(svg);
+    } else modo("spec");
+  }
+
+  /* ---------- Cadena de percepción ---------- */
+  const ocr = document.getElementById("ocr");
+  const st = ocr.querySelector(".ocr-st");
+  const estados = ["tarea recuperada", "imagen recibida", "texto reconocido", "respuesta propuesta"];
+  const stepsEl = document.getElementById("steps");
+  pinta(stepsEl, pagina.pipeline, (s, i) => `
+    <li><button type="button" class="step" data-i="${i + 1}" aria-pressed="${i === 0}">
+      <span class="k">${esc(s.k)}</span>
+      <span class="st"><b>${esc(s.titulo)}</b><span>${esc(s.txt)}</span></span>
+    </button></li>`);
+  const botones = [...stepsEl.querySelectorAll(".step")];
+  let paso = 1, timer = null, manual = false;
+  const ir = n => {
+    paso = n; ocr.dataset.step = n;
+    if (st) st.textContent = estados[n - 1];
+    botones.forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.i === n)));
+  };
+  ir(1);
+  botones.forEach(b => b.addEventListener("click", () => { manual = true; clearInterval(timer); timer = null; ir(+b.dataset.i); }));
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+    new IntersectionObserver(([e]) => {
+      if (manual) return;
+      if (e.isIntersecting && !timer) timer = setInterval(() => ir(paso % botones.length + 1), 3000);
+      else if (!e.isIntersecting && timer) { clearInterval(timer); timer = null; }
+    }, { threshold: .4 }).observe(ocr);
+  }
+  document.getElementById("leccion").textContent = pagina.leccion;
+  const pf = perfil.proyectos.find(p => p.id === "deberes-frances");
+  if (pf) {
+    const tags = (pf.tecnologias || []).map(t => `<span>${esc(t)}</span>`).join("");
+    document.getElementById("pipe-foot").innerHTML = `<div class="tags">${tags}</div>` +
+      (pf.evidencia.length ? "" : `<span class="ts-pending">${esc(T.pendiente)}: ${esc(min1(pf.pendiente || T.sin_evidencia))}</span>`);
+  }
+
+  /* ---------- Proyectos: iconos de línea propios ---------- */
+  const ICON = {
+    cubo: '<path d="M16 3 28 9.5v13L16 29 4 22.5v-13Z"/><path d="M4 9.5 16 16l12-6.5M16 16v13"/>',
+    orbita: '<circle cx="16" cy="16" r="3.5"/><ellipse cx="16" cy="16" rx="13" ry="6.5"/><circle cx="27" cy="13" r="1.6"/>',
+    avion: '<path d="M16 3c1.3 0 2 1.2 2 3v6l10 6v3l-10-3v6l3 2.5V28l-5-1.5-5 1.5v-1.5l3-2.5v-6L4 21v-3l10-6V6c0-1.8.7-3 2-3Z"/>',
+    trazo: '<path d="M4 24c4-8 7-12 9-12s1 8 4 8 4-10 7-10 3 4 4 6"/><path d="M22 4l6 6-9 9h-6v-6Z" opacity=".55"/>',
+    red: '<rect x="4" y="6" width="24" height="18" rx="2"/><path d="M4 11h24M9 28h14M16 24v4"/>',
+    motor: '<circle cx="16" cy="16" r="5"/><path d="M16 3v5M16 24v5M3 16h5M24 16h5M6.8 6.8l3.5 3.5M21.7 21.7l3.5 3.5M6.8 25.2l3.5-3.5M21.7 10.3l3.5-3.5"/>'
+  };
+  pinta("#proj-list", proyectos(pagina.proyectos), p => {
+    const ev = p.tieneEvidencia
+      ? p.evidencia.filter(e => e.tipo === "imagen").slice(0, 1).map(e => `<figure class="slot"><img src="${esc(e.src)}" alt="${esc(e.alt)}" loading="lazy"></figure>`).join("")
+      : `<p class="slot">${esc(T.pendiente)}: ${esc(min1(p.pendiente || T.sin_evidencia))}</p>`;
+    const sub = (p.lista && p.lista.length) ? `<p class="mini">${p.lista.map(esc).join(" · ")}</p>` : "";
+    const tags = (p.tecnologias && p.tecnologias.length) ? `<div class="tags">${p.tecnologias.map(t => `<span>${esc(t)}</span>`).join("")}</div>` : "";
+    const go = p.enlace ? `<a class="link" href="${esc(p.enlace)}" target="_blank" rel="noopener">${esc(p.enlace.replace(/^https?:\/\//, ""))} <span aria-hidden="true">→</span></a>` : "";
+    return `
+    <article class="card" id="p-${esc(p.id)}">
+      <svg class="ico" viewBox="0 0 32 32" aria-hidden="true">${ICON[p.icono] || ICON.cubo}</svg>
+      <span class="chip ${esc(p.estado)}">${esc(p.estadoTxt)}</span>
+      <h3>${esc(p.titulo)}</h3>
+      <p>${esc(p.resumen)}</p>
+      <p class="enf">${esc(p.enfoque || "")}</p>
+      ${sub}${tags}${ev}${go}
+    </article>`;
+  });
+
+  /* ---------- Observar ---------- */
+  pinta("#obs-list", pagina.observar, (o, i) => `<li><span class="n">${String(i + 1).padStart(2, "0")}</span><h3>${esc(o.titulo)}</h3><p>${esc(o.texto)}</p></li>`);
+
+  /* ---------- Estancia y perfil ---------- */
+  pinta("#si-es", perfil.estancia.si_es, t => `<li>${esc(t)}</li>`);
+  pinta("#no-es", perfil.estancia.no_es, t => `<li>${esc(t)}</li>`);
+  pinta("#reqs", perfil.estancia.requisitos, r => `<div><dt>${esc(r.titulo)}</dt><dd>${esc(r.texto)}</dd></div>`);
+
+  const mcer = ["A1", "A2", "B1", "B2", "C1", "C2"];
+  pinta("#idiomas", perfil.idiomas, l => {
+    const celdas = mcer.map((x, i) => {
+      const cls = !l.rango ? "on" : i <= l.rango[0] ? "on" : i <= l.rango[1] ? "part" : "";
+      return `<i class="${cls}"><span>${x}</span></i>`;
+    }).join("");
+    return `<div class="lang"><div class="lang-h"><b>${esc(l.nombre)}</b><span>${esc(l.nivel)}</span></div><div class="scale" aria-hidden="true">${celdas}</div><p>${esc(l.detalle)}</p></div>`;
+  });
+  pinta("#conoc", perfil.conocimientos, c => `<div><h4>${esc(c.titulo)}</h4><p>${c.items.map(esc).join(" · ")}</p></div>`);
+
+  const av = document.getElementById("aviso");
+  if (av) av.textContent = T.aviso + " Anyverse es una marca de su titular; esta página no utiliza su logotipo ni materiales propios.";
+
+  revela();
+}
+</script>
+</body>
+</html>
